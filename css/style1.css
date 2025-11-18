@@ -1,0 +1,16 @@
+body{
+    background-color: #f4f4f4;
+}
+
+#ana-başlik{
+    color: navy;
+}
+.tanitim{
+    font-size: 18px;
+    color:darkslategray
+}
+
+a{
+    text-decoration: none;
+    color: crimson;
+}

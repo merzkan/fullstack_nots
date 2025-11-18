@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-100 flex justify-center items-start pt-20 min-h-screen">
+
+    <main class="bg-white p-8 rounded-lg shadow-lg w-full max-w-md">
+        <h1 class="text-3xl font-bold mb-6 text-slate-800">Yapılacaklar Listesi</h1>
+        
+        <form id="todo-form" class="flex gap-2 mb-6">
+            <input 
+                id="todo-input"
+                type="text" 
+                placeholder="Yeni bir görev ekle..."
+                class="flex-grow p-3 rounded-md border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-400"
+            />
+            <button 
+                type="submit" 
+                class="bg-blue-500 text-white font-bold py-3 px-6 rounded-md hover:bg-blue-600 transition-colors"
+            >
+                Ekle
+            </button>
+        </form>
+
+        <ul id="todo-list">
+            </ul>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

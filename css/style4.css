@@ -1,0 +1,36 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body{
+    font-family: sans-serif;
+}
+
+.menu{
+    background-color: navy;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.logo{
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.menu-link{
+    color: lightblue;
+    text-decoration: none;
+}
+
+@media (min-width: 768px) {
+  .menu{
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}

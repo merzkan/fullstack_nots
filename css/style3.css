@@ -1,0 +1,28 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body{
+    font-family: sans-serif;
+}
+
+.menu{
+    background-color: navy;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo{
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.menu-link{
+    color: lightblue;
+    text-decoration: none;
+}

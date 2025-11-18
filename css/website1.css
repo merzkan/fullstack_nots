@@ -1,0 +1,190 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: 'Poppins', sans-serif; 
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+a{
+    text-decoration: none;
+    color: #333;
+}
+
+img{
+    max-width: 100%;
+}
+
+/* HEADER BÖLÜMÜ */
+header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px; 
+    padding: 20px 40px;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+@media (min-width:768px) {
+    header{
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+header nav ul li a {
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+header nav ul li a:hover {
+    color: #007BFF;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+/* HERO BÖLÜMÜ */
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 90vh
+}
+
+.hero h1 {
+    font-size: 40px; 
+    margin-bottom: 10px;
+    text-align: center; 
+}
+
+.hero p {
+    font-size: 18px; 
+    color: #555;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+
+.hero-button {
+    background-color: #007BFF;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.hero-button:hover {
+    background-color: #0056b3;
+    transform: translateY(-3px);
+}
+
+@media (min-width: 768px) {
+    .hero h1 {
+        font-size: 56px;
+    }
+
+    .hero p {
+        font-size: 24px; 
+    }
+
+}
+
+/* PROJELER BÖLÜMÜ */
+
+.projeler{
+    padding: 60px 40px;
+}
+
+.bolum-basligi{
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.proje-listesi {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+.proje-karti {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    overflow: hidden; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.proje-karti:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.proje-karti img {
+    width: 100%;
+    display: block; 
+}
+
+.proje-karti h3 {
+    font-size: 22px;
+    margin: 20px;
+}
+
+.proje-karti p {
+    font-size: 16px;
+    margin: 0 20px 20px 20px;
+    color: #666;
+}
+
+@media (min-width: 768px) {
+    .proje-listesi {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 1024px) {
+    .proje-listesi {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+
+/* FOOTER BÖLÜMÜ */
+
+footer {
+    background-color: #333; 
+    color: white; 
+    text-align: center; 
+    padding: 40px 20px; 
+}
+
+.sosyal-medya a{
+    color: white;
+    margin: 0 15px;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.sosyal-medya a:hover{
+    color: #007BFF;
+}
+
+.copyright {
+    font-size: 14px;
+    opacity: 0.7; 
+}
