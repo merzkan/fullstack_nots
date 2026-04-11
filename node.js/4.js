@@ -36,7 +36,7 @@ Bu, en önemli adımdır.
         Açılan ekranda, sana özel olarak oluşturulmuş bağlantı metnini (connection string) kopyala. 
         Şöyle bir şeye benzeyecektir: mongodb+srv://kullaniciadi:<password>@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority
 
-mongodb+srv://<db_username>:<db_password>@gemini.av3g8fk.mongodb.net/?retryWrites=true&w=majority&appName=gemini
+mongodb+srv://<db_username>:<db_password>@gemini.asdsadas.mongodb.net/?retryWrites=true&w=majority&appName=gemini
 
 Adım 2: Projeyi Güncelle ve Mongoose'u Kur
 1.Terminalde, express-sunucum klasörünün içindeyken Mongoose'u projeye ekle:npm install mongoose

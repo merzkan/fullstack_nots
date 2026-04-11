@@ -71,7 +71,7 @@ const PORT = 3000;
 // --- VERİTABANI BAĞLANTI KODU ---
 // MongoDB Atlas'tan kopyaladığın bağlantı metnini buraya yapıştır.
 // <password> kısmını kendi şifrenle değiştirmeyi unutma!
-const dbURI = 'mongodb+srv://merzkan415:m4CXv1K9lUzCiV0o@gemini.av3g8fk.mongodb.net/?retryWrites=true&w=majority&appName=gemini';
+const dbURI = 'mongodb+srv://name:password.asdasdas.mongodb.net/?retryWrites=true&w=majority&appName=gemini';
 
 
 mongoose.connect(dbURI)
